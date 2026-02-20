@@ -1,0 +1,152 @@
+:root {
+    --primary: #b08968;
+    --dark: #3e3e3e;
+    --light: #f8f5f2;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--light);
+    margin: 0;
+    color: var(--dark);
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.cart {
+    display: inline-block;
+    margin-left: 1rem;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.canvas-container {
+    height: 320px;
+    background: linear-gradient(145deg, #e8e2dc, #f8f5f2);
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-price {
+    font-size: 1.4rem;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.btn {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 1rem;
+    background: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--primary);
+}
+.brand-center {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 50px;
+    letter-spacing: 3px;
+    color: #b58e6f;
+    text-transform: uppercase;
+}
+.canvas-container {
+    height: 320px;        /* ajusta altura visual */
+    display: flex;
+    align-items: center;  /* centra vertical */
+    justify-content: center; /* centra horizontal */
+    background: #f4f1ed;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+canvas {
+    max-height: 260px;
+    width: auto !important;
+}
+.product-card {
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.canvas-container {
+    position: relative; /* necesario para posicionar el badge */
+}
+
+.status-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #b58e6f;
+    color: white;
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
